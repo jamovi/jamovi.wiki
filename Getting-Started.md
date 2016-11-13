@@ -12,4 +12,4 @@ Once *jmc* is installed, you should be able to invoke it with:
 
 ## jamovi modules
 
-jamovi modules begin as source R packages
+jamovi modules begin as source R packages, but contain an additional `jamovi/` directory. This directory is ignored by the R package install process, and so the R package can be installed and used within R in the usual way. However, with the `jamovi/` directory, the R package can also be compiled into a jamovi module.
