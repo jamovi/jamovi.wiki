@@ -1,15 +1,16 @@
-In order to begin writing modules for *jamovi*, it is necessary to install the *jamovi-compiler* or *jmc*. *jmc* requires the nodejs to be installed, which is available [here](https://nodejs.org/en/). Any recent version of node will work. Once node is installed, the `npm` tool should be available from the command line (this should be added to the path automatically) and *jmc* can be installed with:
+jamovi modules are built from source R packages that have extra jamovi-specific files included in them. In order to build an R package into a jamovi module, the package needs to have:
 
-    npm install -g git+https://git@github.com/jamovi/jamovi-compiler.git
+ - `jmvcore` listed as an import in `DESCRIPTION`
+ - a `jamovi/` folder in the packages root (i.e. alongside the `DESCRIPTION` file)
+ - a `.a.yaml` file inside `jamovi/` for each analysis to be made available in jamovi
+ - a `.b.R` file for each analysis to made available in jamovi
 
-Although on Linux or macOS, you will probably want to prefix this with `sudo`:
+Such an R package, can be built into a jamovi module using the *jamovi-compiler*, available from [here](https://github.com/jamovi/jamovi-compiler#readme). Once installed, the jamovi-compiler can be invoked at the terminal with:
 
-    sudo npm install -g git+https://git@github.com/jamovi/jamovi-compiler.git
+    jmc /path/to/package
 
-Once *jmc* is installed, you should be able to invoke it with:
+This will produce a *packagename*.jmo file in the current working directory. This `.jmo` file is a jamovi module, and can be distributed and sideloaded into jamovi.
 
-    jmc
+To learn more about developing an R package as a jamovi module, we recommend working through the following examples.
 
-## jamovi modules
-
-jamovi modules begin as source R packages, but contain an additional `jamovi/` directory. This directory is ignored by the R package install process, and so the R package can be installed and used within R in the usual way. However, with the `jamovi/` directory, the R package can also be compiled into a jamovi module.
+[Example 1](Example 1)
