@@ -31,7 +31,7 @@ options:
 
 The format of this file is YAML (more information about YAML can be found [here](http://yaml.org/), but it's pretty self explanatory).
 
-The important parts here are the `name`, which will correspond to the name of the R function in the package, and the options. The options form the arguments that the R function will receive. In this case, the first argument is called `data`, and it's type of `Data` means that it will expect an R data.frame. The second and third arguments are `dependent` and `group` and are of type `Variable`. These arguments will expect a character vector of length one, which will name a column in the `data` data.frame. The fourth argument `equVar`, is of type `Bool` and will accept the values TRUE or FALSE. As we will see, these options will also correspond to UI elements in jamovi.
+The important parts here are the `name`, which will correspond to the name of the R function in the package, and the options form the arguments that the R function will receive. In this case, the first argument is called `data`, and it's type of `Data` means that it will expect an R data.frame. The second and third arguments are `dependent` and `group` and are of type `Variable`. These arguments will expect a character vector of length one, which will name a column in the `data` data.frame. The fourth argument `equVar`, is of type `Bool` and will accept the values TRUE or FALSE. Additionally, these options will correspond to UI elements in jamovi.
 
 To build this example we will use the [jamovi-compiler](https://github.com/jamovi/jamovi-compiler) which you should already have installed.
 
@@ -66,10 +66,10 @@ Example00Class <- R6::R6Class(
 
 ```
 
-As can be seen, jamovi analyses make use of the R6 classes. In the next example, we will modify this function to perform an analysis.
+In the next example, we will modify this function to implement the analysis.
 
-In addition to generating these files, the compiler will build the package into `jmvexamples.jmo`, which is a jamovi module that can be loaded into jamovi. From within jamovi, you can 'sideload' this module by choosing `Modules ...` -> `Sideload` ... -> select the `.jmo` file), and a new menu entry should appear listing each of the examples.
+In addition to generating these files, the compiler will build the package into `jmvexamples.jmo`, which is a jamovi module. From within jamovi, you can 'sideload' this module by choosing `Modules ...` -> `Sideload` ... -> select the `.jmo` file), and a new menu entry should appear listing each of the examples.
 
-Select `Example 00` from this list, and you should be greeted by a user interface that you can interact with. Interacting with the analysis options has no effect, because we have not provided the analysis implementation yet. This we will look at in the following example.
+Select `Example 00` from this list, and you will be greeted by a user interface that you can interact with. Interacting with the analysis options has no effect, because we have not provided the analysis implementation yet. This we will look at in the following example.
 
 [Example 01](Example 01)
