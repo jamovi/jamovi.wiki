@@ -1,3 +1,5 @@
+This guide is designed to get you started developing modules for jamovi. Following it is a sequence of examples which guide you through the basics of implementing analyses for jamovi.
+
 jamovi modules are built from source R packages that have extra jamovi-specific files included in them. In order to build an R package into a jamovi module, the package needs to have:
 
  - `jmvcore` listed as an import in `DESCRIPTION`
