@@ -45,9 +45,30 @@ For each `.a.yaml` file, the corresponding files will be generated:
  - `R/*.h.R`
  - `jamovi/ui/*.src.js`
 
-`.b.R` files are 'body' files, and are where the implementation of the analysis is placed. `.h.R` files are 'header' files, and should not be edited. `.src.js` files describe the user interface for the analysis.
+`.b.R` files are 'body' files, and are where the implementation of the analysis is placed. `.h.R` files are 'header' files, and should not be edited. `.src.js` files describe the user interface for the analysis. For now we will just look at the `.b.R` file, which is as follows:
 
-Next the compiler will build these into `jmvexamples.jmo`, which is a jamovi module that can be loaded into jamovi. From within jamovi, you can 'sideload' this module by choosing `Modules ...` -> `Sideload` ... -> select the `.jmo` file), and a new menu entry should appear listing each of the examples.
+```
+
+# This file is a generated template, your changes will not be overwritten
+
+Example00Class <- R6::R6Class(
+    "Example00Class",
+    inherit = Example00Base,
+    private = list(
+        .run = function() {
+
+            # `self$data` contains the data
+            # `self$options` contains the options
+            # `self$results` contains the results object (to populate)
+
+        })
+)
+
+```
+
+As can be seen, jamovi analyses make use of the R6 classes. In the next example, we will modify this function to perform an analysis.
+
+In addition to generating these files, the compiler will build the package into `jmvexamples.jmo`, which is a jamovi module that can be loaded into jamovi. From within jamovi, you can 'sideload' this module by choosing `Modules ...` -> `Sideload` ... -> select the `.jmo` file), and a new menu entry should appear listing each of the examples.
 
 Select `Example 00` from this list, and you should be greeted by a user interface that you can interact with. Interacting with the analysis options has no effect, because we have not provided the analysis implementation yet. This we will look at in the following example.
 
