@@ -76,4 +76,4 @@ And for each ttest result, we want to populate a row in the table:
 ...
 ```
 
-the `$setRow()` function can be called with either rowKey, 
+the `$setRow()` function can be called with either `rowKey`, or `rowNo`. `values` is a list containing the values to be placed into the row. The names (in this case `stat`, `df` and `p`) correspond to the column names specified in the `.r.yaml` file. The values retrieved from the t-test result object are named, and require being 'unnamed', as can be seen.
