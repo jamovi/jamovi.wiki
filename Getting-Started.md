@@ -15,4 +15,4 @@ This will produce a *packagename*.jmo file in the current working directory. Thi
 
 To learn more about developing an R package as a jamovi module, we recommend working through the following examples.
 
-[Next >> Example 1](Example 1)
+[Next >> Example 0](Example 0)
