@@ -72,4 +72,4 @@ In addition to generating these files, the compiler will build the package into 
 
 Select `Example 00` from this list, and you will be greeted by a user interface that you can interact with. Interacting with the analysis options has no effect, because we have not provided the analysis implementation yet. This we will look at in the following example.
 
-[Next >> Example 01](Example 01)
+[Next >> Example 1](Example 1)
