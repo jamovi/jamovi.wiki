@@ -1,11 +1,11 @@
-This example is from the `Rjamovi-examples` package (or `jmvexamples`) which implements an independent samples t-test. We recommend you download from its GitHub page [here](https://github.com/jamovi/Rjamovi-examples). 
+This example is from the `jmvexamples` which implements an independent samples t-test. We recommend you download from its GitHub page [here](https://github.com/jamovi/jmvexamples). 
 
-In the root of each jamovi R package is a `jamovi/` folder, containing `.a.yaml` files describing each analysis. For this example, the relevant file is `Rjamovi-examples/jamovi/Example00.a.yaml` which contains:
+In the root of each jamovi R package is a `jamovi/` folder, containing `.a.yaml` files describing each analysis. For this example, the relevant file is `jmvexamples/jamovi/Example00.a.yaml` which contains:
 
 ```
 ---
 name:    Example00
-title:   Example 00
+title:   Example 0
 version: "1.0.0"
 jmc: "1.0.0"
 description: >
