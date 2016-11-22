@@ -9,7 +9,7 @@ jamovi modules are built from source R packages that have extra jamovi-specific 
 
 Such an R package, can be built into a jamovi module using the *jamovi-compiler*, available from [here](https://github.com/jamovi/jamovi-compiler#readme). Once installed, the jamovi-compiler can be invoked at the terminal with:
 
-    jmc  path/to/package  output/path
+    jmc  path/to/package
 
 This will produce a *packagename*.jmo file in the current working directory. This `.jmo` file is a jamovi module, and can be distributed and sideloaded into jamovi.
 
